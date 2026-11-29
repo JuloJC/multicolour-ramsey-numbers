@@ -1,7 +1,7 @@
 {
   "author": "Julien Courties",
-  "date": "2026-11",
-  "note": "previous values are the best known to the author from the tables used; the literature search was not exhaustive; not peer reviewed",
+  "date": "2026-11-29",
+  "note": "previous values are the best known to the author from the tables used; the literature search was not exhaustive; not peer reviewed v23: values raised by the septupling and quadrupling work; certificates pending for R(5,5,5,5,5) >= 46,298 and R7(5) >= 4,537,050 (see CHANGELOG).",
   "records": [
     {
       "number": "R(3,5,5)",
@@ -10,9 +10,9 @@
         5,
         5
       ],
-      "lower_bound": 140,
-      "order_of_colouring": 139,
-      "certificate": "records/R_3_5_5_n139_firstrow.txt",
+      "lower_bound": 147,
+      "order_of_colouring": 146,
+      "certificate": "records/R_3_5_5_n146_firstrow.txt",
       "certificate_format": "first row",
       "previous_best_known_to_us": "139 (Radziszowski rev. 18, Table XIb)",
       "verification": "exhaustive"
@@ -24,9 +24,9 @@
         5,
         6
       ],
-      "lower_bound": 192,
-      "order_of_colouring": 191,
-      "certificate": "records/R_3_5_6_n191_firstrow.txt",
+      "lower_bound": 197,
+      "order_of_colouring": 196,
+      "certificate": "records/R_3_5_6_n196_firstrow.txt",
       "certificate_format": "first row",
       "previous_best_known_to_us": "181 (Radziszowski rev. 18, Table XIb)",
       "verification": "exhaustive"
@@ -38,11 +38,25 @@
         5,
         7
       ],
-      "lower_bound": 267,
-      "order_of_colouring": 266,
-      "certificate": "records/R_3_5_7_n266_firstrow.txt",
+      "lower_bound": 277,
+      "order_of_colouring": 276,
+      "certificate": "records/R_3_5_7_n276_firstrow.txt",
       "certificate_format": "first row",
       "previous_best_known_to_us": "241 (Radziszowski rev. 18, Table XIb)",
+      "verification": "exhaustive"
+    },
+    {
+      "number": "R(4,4,5)",
+      "limits": [
+        4,
+        4,
+        5
+      ],
+      "lower_bound": 159,
+      "order_of_colouring": 158,
+      "certificate": "records/R_4_4_5_n158_firstrow.txt",
+      "certificate_format": "first row",
+      "previous_best_known_to_us": "149 (Rowley composition of published bricks; no value published for these parameters; 128 by monotonicity)",
       "verification": "exhaustive"
     },
     {
@@ -52,10 +66,10 @@
         5,
         5
       ],
-      "lower_bound": 241,
-      "order_of_colouring": 240,
-      "certificate": "records/R_4_5_5_n240_matrix.txt",
-      "certificate_format": "matrix",
+      "lower_bound": 268,
+      "order_of_colouring": 267,
+      "certificate": "records/R_4_5_5_n267_firstrow.txt",
+      "certificate_format": "first row",
       "previous_best_known_to_us": "217 (deduced from published values by quadrupling; no value published for these parameters)",
       "verification": "exhaustive"
     },
@@ -67,9 +81,9 @@
         5,
         5
       ],
-      "lower_bound": 770,
-      "order_of_colouring": 769,
-      "certificate": "records/R_3_4_5_5_n769_firstrow.txt",
+      "lower_bound": 930,
+      "order_of_colouring": 929,
+      "certificate": "records/R_3_4_5_5_n929_firstrow.txt",
       "certificate_format": "first row",
       "previous_best_known_to_us": "729 (Rowley 2022, arXiv:2203.13476)",
       "verification": "exhaustive"
@@ -82,10 +96,10 @@
         5,
         6
       ],
-      "lower_bound": 1065,
-      "order_of_colouring": 1064,
-      "certificate": "records/R_3_4_5_6_n1064_matrix.txt",
-      "certificate_format": "matrix",
+      "lower_bound": 1316,
+      "order_of_colouring": 1315,
+      "certificate": "records/R_3_4_5_6_n1315_firstrow.txt",
+      "certificate_format": "first row",
       "previous_best_known_to_us": "865 (deduced from published values by quadrupling; no value published for these parameters)",
       "verification": "exhaustive"
     },
@@ -98,10 +112,10 @@
         5,
         5
       ],
-      "lower_bound": 44338,
-      "order_of_colouring": 44337,
-      "certificate": "records/R_5_5_5_5_5_n44337_firstrow.txt",
-      "certificate_format": "first row",
+      "lower_bound": 46298,
+      "order_of_colouring": 46297,
+      "certificate": null,
+      "certificate_format": "certificate for v23 not yet produced (background run stopped); v22 certificate for 44,338 kept in records/",
       "previous_best_known_to_us": "41626 (Radziszowski rev. 18, Table XIa; Rowley 2022)",
       "verification": "see README, section 4"
     },
@@ -116,12 +130,13 @@
         5,
         5
       ],
-      "lower_bound": 4344970,
-      "order_of_colouring": 4344969,
-      "certificate": "records/R_5_5_5_5_5_5_5_n4344969_firstrow.txt",
-      "certificate_format": "first row",
-      "previous_best_known_to_us": "3974441 (Rowley 2022, Table 2)",
+      "lower_bound": 4537050,
+      "order_of_colouring": 4537049,
+      "certificate": null,
+      "certificate_format": "certificate not yet produced for v23 (Lean-certified septupling theorem); v22 certificate kept in records/",
+      "previous_best_known_to_us": "4,344,970 (Rowley composition, v22)",
       "verification": "composition theorem, see README section 4"
     }
-  ]
+  ],
+  "version": "v23"
 }

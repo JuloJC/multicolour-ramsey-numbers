@@ -1,0 +1,9 @@
+Atlas v23 (29 November 2026) - notes
+=====================================
+Atlas: 3,304 of 6,426 rows improve on v22 (none decreases); 68 of 335 rows of the 3-colour 11-15 sheet improve.
+Library: atomes.txt = Atome_Modele.txt, 597 atoms, 58 templates, 2 shifted templates.
+  97 atoms are certified by the Lean theorems (theory/Quadruplement.lean, theory/Septuplement.lean): 64 septuplings, 33 quadruplings.
+  36 giant atoms (up to 49,924 vertices) are proven through those theorems; their direct search was not done.
+Records: R(5,5,5,5,5) >= 46,298 (certificate pending); R7(5) >= 4,537,050 (certificate pending); R(3,4,5,5) >= 930; R(3,5,6) >= 197;
+  R(3,5,7) >= 277; R(4,5,5) >= 268; R(3,4,5,6) >= 1,316; R(4,4,5) >= 159. First-row certificates in records/ (verified with tools/verify).
+Not checked: the septupling against the literature. Origin label: the v22 label "Our bricks (Paley-doubling atoms, Nov 2026)" is written "Our bricks".
