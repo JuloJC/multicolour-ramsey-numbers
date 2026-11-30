@@ -1,6 +1,6 @@
 {
   "author": "Julien Courties",
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "note": "previous values are the best known to the author from the tables used; the literature search was not exhaustive; not peer reviewed v23: values raised by the septupling and quadrupling work; certificates pending for R(5,5,5,5,5) >= 46,298 and R7(5) >= 4,537,050 (see CHANGELOG).",
   "records": [
     {
@@ -138,5 +138,5 @@
       "verification": "composition theorem, see README section 4"
     }
   ],
-  "version": "v23"
+  "version": "v25"
 }

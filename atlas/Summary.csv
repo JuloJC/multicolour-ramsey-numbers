@@ -2,13 +2,13 @@ Atlas of multicolour lower bounds: summary by number of colours
 "Breakdown of the 6,426 rows of the Atlas tab, by number of colours, according to the origin of the best result."
 
 Colours,Number of parameter sets,Published,Published (deduced),Published bricks + theorems,Our bricks + published,Our bricks,Tabu
-2,,,,,,,
-3,,,,,,,
-4,,,,,,,
-5,,,,,,,
-6,,,,,,,
-7,,,,,,,
-Total,,,,,,,
+2,36,36,0,0,0,0,0
+3,120,20,22,15,28,35,0
+4,330,11,41,54,160,64,0
+5,792,3,29,204,483,73,0
+6,1716,3,36,488,1101,88,0
+7,3432,2,21,881,2403,125,0
+Total,6426,75,149,1642,4175,385,0
 
 "Reading. “Published” and “Published (deduced)”: the best result comes from the literature (published value, or deduced from published values by a theorem). “Published bricks + theorems”: built by our planner with published bricks and theorems, without any of our bricks. “Our bricks + published”: built with one of our bricks, which adds a margin. “Our bricks”: built with our bricks, without which we would remain below the best published value or the value deduced from published ones. “Tabu”: non-linear colouring found by tabu search."
-"These rows are not records: for most parameters, no value is published. The eight records of the note are in the Our records tab; the detail of what comes from our bricks is in the Provenance tab."
+"These rows are not records: for most parameters, no value is published. The eight records of the note are in the Our records tab; the detail of what comes from our bricks is in the Origin and Calculation columns of the Atlas tab."

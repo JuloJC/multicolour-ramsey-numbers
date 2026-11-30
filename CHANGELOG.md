@@ -2,6 +2,25 @@
 
 All notable changes to the records, the Atlas and the library of bricks. Newest first. Dates are the day the version was produced.
 
+## v25 — 2026-11-30
+- **Library: 691 atoms** (v24: 597), 58 templates, 2 shifted templates (`library/Atome_Modele.txt`). 94 atoms are added:
+  - 32 cyclic atoms found by the searches of 30 November (a colour of limit 3 added to a cyclic atom, or doubling). 31 exceed our previous linear colourings; one is kept as a starting point. The 1,545 new atoms produced by these searches were all re-verified by an independent exhaustive clique search; the 32 filed were also checked by the Atelier.
+  - 20 cyclic septuplings: one verified by direct search on two machines, one by direct search here, 18 theorem-only.
+  - 42 cyclic quadruplings: 6 verified by direct search and by the projection proof, 29 by the projection proof only, 7 chained (their source atom is itself theorem-certified).
+- **Atlas v25:** 531 rows rise over v24; none decreases. 3,457 of the 6,426 rows are above their v22 values (v24: 3,304); the 3 rows corrected in v24 remain below. 6 rows of the 3-colour 11–15 sheet rise. Origin counts: Published 75; Published (deduced) 149; Published bricks + theorems 1,642; Our bricks + published 4,175; Our bricks 385; Tabu 0; total 6,426.
+- **R(3,5,5,5) ≥ 1,626** (v24: 1,596; survey: 1,430): cyclic atom (3,5,5,5 ; 1625), obtained by adding a colour of limit 3 to the atom (5,5,5 ; 473). Certificate `records/R_3_5_5_5_n1625_firstrow.txt`, checked with `tools/verify` (every vertex) and `tools/verify_linear0`. The other headline values are unchanged.
+- Other examples: R(3,3,5,9) ≥ 1,552 (v24: 1,461); R(3,5,5,10) ≥ 6,205 (5,841); R(3,3,3,5,7) ≥ 3,068 (2,894); R(4,6,8,10) ≥ 32,117 (30,449).
+- **Theorem-certified atoms:** 150 atoms (3,220 to 49,924 vertices) are not checked by direct search; 455 Atlas rows and 2 rows of the 11–15 sheet depend on them. The largest atom checked by direct search now has 8,855 vertices. The atom (7,8,9 ; 6580), theorem-certified in v23, has since been verified by direct search.
+- `README.md`: new section "Current status" with the current headline values and their certificates. All first-row certificates listed there were re-run with the verifiers of `tools/`.
+- Still pending: certificates for R(5,5,5,5,5) ≥ 46,298 and R7(5) ≥ 4,537,050. The septupling has not been compared with the literature.
+
+## v24 — 2026-11-30
+- **Correction of two published values used as seeds**, notified by their author, F. Rowley (private communication, 30 November 2026): R(8,8,8) ≥ 6,534 (the survey, rev. 18, and the Atlas up to v23 had 7,174) and R(3,10,10) ≥ 2,481 (the survey has 2,841, a transcription error). The whole Atlas was recomputed with the corrected seeds: one other row depended on them, R(3,3,3,3,10,10) ≥ 90,977 (was 91,305 by Robertson's formula; now template (9,9,3 ; 1282) × pentagon, then two quadruplings, published bricks only). These three rows are below their v22 values; every other row is that of v23 (3,304 rows above v22). No value changes in the 3-colour 11–15 sheet.
+- 6,534 is also the value our neighbourhood-construction computation gave for R(8,8,8) (the "open question on R3(8)" of the note). Our planner's own constructions for the two corrected parameters are lower: R(8,8,8) ≥ 5,657 and R(3,10,10) ≥ 2,391.
+- Origin counts after v24: Published 75; Published (deduced) 151; Published bricks + theorems 1,778; Our bricks + published 4,039; Our bricks 383; Tabu 0; total 6,426.
+- `library/Atelier_Ramsey.cpp`: the two records of its comparison table are corrected. `atlas/Upper_bounds_2-7_colours.csv`: lower bound and gap of the three rows updated (upper bounds unchanged).
+- Fixes to the v23 files: `atlas/Summary.csv` had no numbers in v23 (it was written before the workbook was recalculated); in the 3-colour 11–15 sheet the v22 label "Our bricks (Paley-doubling atoms, Nov 2026)" (133 rows) is now written "Our bricks", as in the main sheet.
+
 ## v23 — 2026-11-29
 - **Atlas v23.** 3,304 of the 6,426 rows improve on v22; none decreases. 68 of the 335 rows of the 3-colour 11–15 sheet improve. Origin counts after v23: Published 75; Published (deduced) 152; Published bricks + theorems 1,777; Our bricks + published 4,039; Our bricks 383; Tabu 0; total 6,426. The v22 label "Our bricks (Paley-doubling atoms, Nov 2026)" (109 unchanged rows) is written "Our bricks"; the detail stays in the Calculation column. The Tabu rows R(4,4,6) and R(4,5,5) are now "Our bricks": the new atoms (4,4,6 ; 203) and (4,5,5 ; 267) beat the tabu values.
 - **Library.** `library/Atome_Modele.txt` (= `atomes.txt`): 597 atoms, 58 templates, 2 shifted templates. 97 atoms are certified by the Lean theorems in `theory/` (64 septuplings, 33 quadruplings); 36 of them are giant atoms (up to 49,924 vertices) whose direct search was not done. The largest atom checked directly is 7,910 vertices.

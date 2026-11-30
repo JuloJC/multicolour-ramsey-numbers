@@ -567,7 +567,7 @@ static void initRecords() {
     auto add = [&](VI k, ll o, const char* src) { Rec x; x.ks = trie(k); x.ordre = o; x.src = src; RECORDS.push_back(x); };
     const char* R18 = "Radziszowski, Small Ramsey Numbers, rev. 18 (24 avril 2026)";
     // tableau XIa (nombres diagonaux, bornes R >= v : ordre = v - 1)
-    { ll d3[8] = { 17,128,454,1106,3214,7174,15041,23094 }; for (int i = 0; i < 8; i++) add({ 3 + i,3 + i,3 + i }, d3[i] - 1, R18);
+    { ll d3[8] = { 17,128,454,1106,3214,6534,15041,23094 }; for (int i = 0; i < 8; i++) add({ 3 + i,3 + i,3 + i }, d3[i] - 1, i == 5 ? "Rowley, valeur corrigee par son auteur le 30-11-2026 (la rev. 18 de Radziszowski indique 7174)" : R18);   // 30-11-2026 : R(8,8,8) >= 6534 et non 7174 (correction communiquee par F. Rowley)
       ll d4[7] = { 51,634,4073,23502,94874,182002,719204 }; for (int i = 0; i < 7; i++) add({ 3 + i,3 + i,3 + i,3 + i }, d4[i] - 1, R18);
       ll d5[4] = { 162,4176,41626,258506 }; for (int i = 0; i < 4; i++) add({ 3 + i,3 + i,3 + i,3 + i,3 + i }, d5[i] - 1, R18);
       ll d6[3] = { 538,32006,441606 }; for (int i = 0; i < 3; i++) add({ 3 + i,3 + i,3 + i,3 + i,3 + i,3 + i }, d6[i] - 1, R18);
@@ -577,7 +577,7 @@ static void initRecords() {
       int m4[6] = { 55,89,117,152,193,242 }; for (int i = 0; i < 6; i++) add({ 3,4,4 + i }, m4[i] - 1, R18);
       add({ 3,5,5 }, 138, R18); add({ 3,5,6 }, 180, R18); add({ 3,5,7 }, 240, R18); }
     // autres bornes citees dans la revision 18
-    add({ 3,6,6 }, 337, R18); add({ 3,7,7 }, 673, R18); add({ 3,8,8 }, 940, R18); add({ 3,9,9 }, 1843, R18); add({ 3,10,10 }, 2840, R18); add({ 8,8,9 }, 10768, R18);
+    add({ 3,6,6 }, 337, R18); add({ 3,7,7 }, 673, R18); add({ 3,8,8 }, 940, R18); add({ 3,9,9 }, 1843, R18); add({ 3,10,10 }, 2480, "Rowley, valeur corrigee par son auteur le 30-11-2026 (la rev. 18 de Radziszowski indique 2841)"); add({ 8,8,9 }, 10768, R18);   // 30-11-2026 : R(3,10,10) >= 2481 et non 2841 (erreur de transcription, correction communiquee par F. Rowley)
     add({ 3,3,3,4 }, 96, R18); add({ 3,3,4,4 }, 173, R18); add({ 3,4,4,4 }, 380, R18); add({ 3,3,3,5 }, 161, R18); add({ 3,3,3,10 }, 512, R18); add({ 3,3,3,11 }, 596, R18);
     add({ 3,4,5,5 }, 728, R18); add({ 3,5,5,5 }, 1429, R18);
     add({ 3,4,5 }, 88, "matrice (3,4,5 ; 88) fournie par l'utilisateur (R(3,4,5) >= 89, Exoo 2017)");

@@ -1,0 +1,11 @@
+Atlas v25 (30 November 2026) - notes
+=====================================
+Library: atomes.txt = Atome_Modele.txt, 691 atoms (v24: 597), 58 templates, 2 shifted templates. 94 atoms added on 30 November:
+  32 cyclic atoms found by search (31 above our previous linear colourings, 1 starting point) ; 20 cyclic septuplings ; 42 cyclic quadruplings.
+Atlas: 531 of the 6,426 rows rise over v24 (none decreases) ; 3,457 rows are above their v22 values ; 3 rows are below (corrections of v24) ; 2,966 are equal.
+  6 of the 335 rows of the 3-colour 11-15 sheet rise.
+Origin counts: Published 75 ; Published (deduced) 149 ; Published bricks + theorems 1,642 ; Our bricks + published 4,175 ; Our bricks 385 ; total 6,426.
+Headline: R(3,5,5,5) >= 1,626 (v24: 1,596 ; survey: 1,430), certificate records/R_3_5_5_5_n1625_firstrow.txt (tools/verify and tools/verify_linear0: SUCCESS).
+Theorem-certified atoms (no direct search): 150, from 3,220 to 49,924 vertices ; 455 Atlas rows and 2 rows of the 11-15 sheet depend on them.
+Largest atom checked by direct search: 8,855 vertices.
+Still pending: certificates for R(5,5,5,5,5) >= 46,298 and R7(5) >= 4,537,050 ; the septupling is not compared with the literature.

@@ -1,0 +1,11 @@
+Atlas v24 (30 November 2026) - notes
+=====================================
+v24 = v23 + correction of two published values, notified by their author F. Rowley on 30 November 2026:
+  R(8,8,8)  >= 6,534   (Radziszowski rev. 18, Table XIa, has 7,174)
+  R(3,10,10) >= 2,481  (Radziszowski rev. 18 has 2,841 : transcription error)
+The whole Atlas was recomputed with the corrected values. One other row depended on them:
+  R(3,3,3,3,10,10) >= 90,977  (was 91,305 by Robertson's formula ; now template (9,9,3 ; 1282) x pentagon, then 2 quadruplings)
+These 3 rows are below their v22 values ; the 6,423 other rows are those of v23 (3,304 rows above v22). The 3-colour 11-15 sheet has no value change.
+Origin counts: Published 75 ; Published (deduced) 151 ; Published bricks + theorems 1,778 ; Our bricks + published 4,039 ; Our bricks 383 ; total 6,426.
+Also fixed: atlas/Summary.csv (no numbers in the v23 file) ; label "Our bricks" in the 11-15 sheet (133 rows) ; library/Atelier_Ramsey.cpp (the two records).
+Still pending from v23: certificates for R(5,5,5,5,5) >= 46,298 and R7(5) >= 4,537,050 ; the septupling is not compared with the literature.

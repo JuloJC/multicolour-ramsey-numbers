@@ -1,4 +1,4 @@
-Our records: the nine bounds of the note (values updated to Atlas v23)
+Our records: the nine bounds of the note (values updated to Atlas v25)
 ,,,,
 Problem,Parameters,Our best bound (R ≥),Nature of the comparison,Bound when first published here (v13–v15)
 "R(5,5,5,5,5)","5,5,5,5,5",46298,Published value: Radziszowski rev. 18 Table XIa,44338
@@ -11,13 +11,13 @@ R₇(5),"5,5,5,5,5,5,5",4537050,"Published value: Rowley 2022, Table 2",4344970
 "R(3,4,5,6)","3,4,5,6",1316,Value deduced from the tables (no published value for these parameters),1065
 "R(4,4,5)","4,4,5",159,Value deduced from published bricks by Rowley's composition (149); no value published for these parameters,154
 ,,,,
-Other rows of Atlas v23 where a value published for exactly the same parameters is exceeded,,,,
+Other rows of Atlas v25 where a value published for exactly the same parameters is exceeded,,,,
 Problem,Parameters,Our best bound (R ≥),Nature of the comparison,Published value (R ≥)
 "R(3,4,8)","3,4,8",195,Published value: Radziszowski rev. 18 Table XIb,193
 "R(3,4,9)","3,4,9",252,Published value: Radziszowski rev. 18 Table XIb,242
 "R(5,5,5)","5,5,5",474,Published value: Radziszowski rev. 18 Table XIa,454
 "R(6,6,6)","6,6,6",1130,Published value: Radziszowski rev. 18 Table XIa,1106
-"R(3,5,5,5)","3,5,5,5",1596,Published value: Radziszowski rev. 18 (h),1430
+"R(3,5,5,5)","3,5,5,5",1626,Published value: Radziszowski rev. 18 (h),1430
 "R(5,5,5,5)","5,5,5,5",4253,Published value: Radziszowski rev. 18 Table XIa,4073
 "R(6,6,6,6,6)","6,6,6,6,6",264054,Published value: Radziszowski rev. 18 Table XIa,258506
 "R(5,5,5,5,5,5)","5,5,5,5,5,5",481422,Published value: Radziszowski rev. 18 Table XIa,441606
