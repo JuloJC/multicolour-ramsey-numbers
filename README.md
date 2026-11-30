@@ -2,7 +2,7 @@
 
 Julien Courties, November 2026.
 
-**Abstract.** We give explicit edge colourings (or, for the two largest, explicit recipes) that improve the best lower bounds known to us for nine multicolour classical Ramsey numbers, and we publish an *Atlas* of lower bounds for 6,426 parameter sets R(k<sub>1</sub>,…,k<sub>r</sub>) (2 to 7 colours, limits up to 10) together with a three-colour extension up to limits 15. Seven of the nine colourings are verified exhaustively by programs that are independent of the programs that found them. The constructions combine F. Rowley's template-and-atom composition, the quadrupling of Xu, Xie, Exoo and Radziszowski, circulant colourings found by SAT, and two non-linear colourings (one found by tabu search, one by SAT search on a ring of Gaussian integers), and one circulant atom found by the same Gaussian-integer search.
+**Abstract.** We give explicit edge colourings (or, for the two largest, explicit recipes) that improve the best lower bounds known to us for nine multicolour classical Ramsey numbers, and we publish an *Atlas* of lower bounds for 6,426 parameter sets R(k<sub>1</sub>,…,k<sub>r</sub>) (2 to 7 colours, limits up to 10) together with a three-colour extension up to limits 15. Seven of the nine colourings are verified exhaustively by programs that are independent of the programs that found them. The constructions combine F. Rowley's template-and-atom composition, the quadrupling of Xu, Xie, Exoo and Radziszowski, circulant colourings found by SAT, and two non-linear colourings (one found by tabu search, one by SAT search on a ring of Gaussian integers), and one circulant atom found by the same Gaussian-integer search. The nine bounds have since been raised: the current values are in the next section.
 
 ## Current status: Atlas v25 (30 November 2026)
 
@@ -29,21 +29,23 @@ The table of Section 1 records the nine bounds as they were first published here
 
 `verify` examines every vertex; `verify_linear0` examines the cliques through vertex 0, which is enough for a linear colouring (Section 4). The last two bounds, and many rows of the Atlas, rest on atoms that were not checked by direct search: they are cyclic quadruplings or septuplings of library atoms, valid by lemmas formalised in Lean 4 ([`theory/Quadruplement.lean`](theory/Quadruplement.lean), [`theory/Septuplement.lean`](theory/Septuplement.lean)) whose hypotheses are checked by program. Such atoms are marked "theorem-certified" in the Atlas. We have not searched the literature for an earlier statement of the septupling, and the comparison with published values is limited to the survey (rev. 18) and the sources cited in the Atlas.
 
-## 1. Results
+## 1. The nine bounds as first published here (versions 13 to 15)
 
 R(k<sub>1</sub>,…,k<sub>r</sub>) is the least N such that every r-colouring of the edges of K<sub>N</sub> contains, for some i, a monochromatic K<sub>k<sub>i</sub></sub> in colour i. A colouring of K<sub>N</sub> in which colour i contains no K<sub>k<sub>i</sub></sub> for every i proves R(k<sub>1</sub>,…,k<sub>r</sub>) ≥ N + 1.
 
-| Number | New bound | Order N of the colouring | Previous best known to us | Certificate | Verified |
-| --- | --- | --- | --- | --- | --- |
-| R(3,5,5) | **≥ 147** | 146 | 139 (published, Radziszowski rev. 18, Table XIb) | [`R_3_5_5_n146_firstrow.txt`](records/R_3_5_5_n146_firstrow.txt) | exhaustive |
-| R(3,5,6) | **≥ 192** | 191 | 181 (published, Table XIb) | [`R_3_5_6_n191_firstrow.txt`](records/R_3_5_6_n191_firstrow.txt) | exhaustive |
-| R(3,5,7) | **≥ 267** | 266 | 241 (published, Table XIb) | [`R_3_5_7_n266_firstrow.txt`](records/R_3_5_7_n266_firstrow.txt) | exhaustive |
-| R(4,4,5) | **≥ 154** | 153 | 149 (computed by Rowley's composition from published bricks; no value published for these parameters; 128 by monotonicity) | [`R_4_4_5_n153_matrix.txt`](records/R_4_4_5_n153_matrix.txt) (matrix) | exhaustive |
-| R(4,5,5) | **≥ 241** | 240 | 217 (deduced from published values by quadrupling; no value published for these exact parameters) | [`R_4_5_5_n240_matrix.txt`](records/R_4_5_5_n240_matrix.txt) (matrix) | exhaustive |
-| R(3,4,5,5) | **≥ 770** | 769 | 729 (Rowley 2022, arXiv:2203.13476; survey) | [`R_3_4_5_5_n769_firstrow.txt`](records/R_3_4_5_5_n769_firstrow.txt) | exhaustive |
-| R(3,4,5,6) | **≥ 1065** | 1064 | 865 (deduced from published values by quadrupling; no value published for these exact parameters) | [`R_3_4_5_6_n1064_matrix.txt`](records/R_3_4_5_6_n1064_matrix.txt) (matrix) | exhaustive |
-| R(5,5,5,5,5) | **≥ 44,338** | 44,337 | 41,626 (survey Table XIa; Rowley 2022) | [`R_5_5_5_5_5_n44337_firstrow.txt`](records/R_5_5_5_5_5_n44337_firstrow.txt) | exhaustive (vertex 0) |
-| R<sub>7</sub>(5) = R(5,5,5,5,5,5,5) | **≥ 4,344,970** | 4,344,969 | 3,974,441 (Rowley 2022, Table 2) | [`R_5_5_5_5_5_5_5_n4344969_firstrow.txt`](records/R_5_5_5_5_5_5_5_n4344969_firstrow.txt) | composition theorem (see §4) |
+**The first column of bounds below is not current.** This table records the nine bounds as they were first published in this repository in early November 2026, with the certificates of that time, which are kept. The column "Current bound (v25)" repeats the value of the table above.
+
+| Number | Bound when first published | Current bound (v25) | Order N of the first colouring | Previous best known to us at that time | Certificate of the first bound | Verified |
+| --- | --- | --- | --- | --- | --- | --- |
+| R(3,5,5) | ≥ 147 | **≥ 147** (unchanged) | 146 | 139 (published, Radziszowski rev. 18, Table XIb) | [`R_3_5_5_n146_firstrow.txt`](records/R_3_5_5_n146_firstrow.txt) | exhaustive |
+| R(3,5,6) | ≥ 192 | **≥ 197** | 191 | 181 (published, Table XIb) | [`R_3_5_6_n191_firstrow.txt`](records/R_3_5_6_n191_firstrow.txt) | exhaustive |
+| R(3,5,7) | ≥ 267 | **≥ 277** | 266 | 241 (published, Table XIb) | [`R_3_5_7_n266_firstrow.txt`](records/R_3_5_7_n266_firstrow.txt) | exhaustive |
+| R(4,4,5) | ≥ 154 | **≥ 159** | 153 | 149 (computed by Rowley's composition from published bricks; no value published for these parameters; 128 by monotonicity) | [`R_4_4_5_n153_matrix.txt`](records/R_4_4_5_n153_matrix.txt) (matrix) | exhaustive |
+| R(4,5,5) | ≥ 241 | **≥ 268** | 240 | 217 (deduced from published values by quadrupling; no value published for these exact parameters) | [`R_4_5_5_n240_matrix.txt`](records/R_4_5_5_n240_matrix.txt) (matrix) | exhaustive |
+| R(3,4,5,5) | ≥ 770 | **≥ 930** | 769 | 729 (Rowley 2022, arXiv:2203.13476; survey) | [`R_3_4_5_5_n769_firstrow.txt`](records/R_3_4_5_5_n769_firstrow.txt) | exhaustive |
+| R(3,4,5,6) | ≥ 1,065 | **≥ 1,316** | 1,064 | 865 (deduced from published values by quadrupling; no value published for these exact parameters) | [`R_3_4_5_6_n1064_matrix.txt`](records/R_3_4_5_6_n1064_matrix.txt) (matrix) | exhaustive |
+| R(5,5,5,5,5) | ≥ 44,338 | **≥ 46,298** | 44,337 | 41,626 (survey Table XIa; Rowley 2022) | [`R_5_5_5_5_5_n44337_firstrow.txt`](records/R_5_5_5_5_5_n44337_firstrow.txt) | exhaustive (vertex 0) |
+| R<sub>7</sub>(5) = R(5,5,5,5,5,5,5) | ≥ 4,344,970 | **≥ 4,537,050** | 4,344,969 | 3,974,441 (Rowley 2022, Table 2) | [`R_5_5_5_5_5_5_5_n4344969_firstrow.txt`](records/R_5_5_5_5_5_5_5_n4344969_firstrow.txt) | composition theorem (see §4) |
 
 "Exhaustive" means that the clique search was run on the whole colouring by the verifiers of this repository. "Previous best known to us" is the best value in the tables we used; our search of the literature was not exhaustive (see §6).
 
@@ -54,9 +56,11 @@ A **linear** colouring on the vertices 0,…,N−1 gives the edge {i,j} the colo
 
 ## 3. Methods
 
+This section and the next describe how the nine colourings of Section 1 (the first certificates) were built and verified. The colourings behind the current values are cyclic atoms of the library ([`library/Atome_Modele.txt`](library/Atome_Modele.txt)), found by doubling or by adding a colour to a cyclic atom, or built by cyclic quadrupling and septupling; the construction of every row is in the Calculation column of the Atlas.
+
 **Composition (Rowley).** A *template* is a period of m−1 digits in which 0,1,… are colours of the template and `J` is a *joker*, a triangle-free length reserved for a colour of the base; φ is the number of lengths before the first joker. Composing a template with a linear colouring V on n vertices (the *base* or *atom*) gives a linear colouring on N = (m−1)(n−1) + 1 + φ vertices: for μ = 1,…,n−1 write the period once, each joker being replaced by the colour of the length μ of V, then append the first φ digits of the period. The limits of the result are those of the template followed by those of V (F. Rowley, *A generalised linear Ramsey graph construction*, Australasian J. Combin., 2021; arXiv:2203.13476, 2022). [`tools/compose.py`](tools/compose.py) is our re-implementation; [`tools/build_all.py`](tools/build_all.py) rebuilds six of the certificates from their ingredients in [`ingredients/`](ingredients/) and checks that they are identical to the stored files.
 
-| Record | Template | Base | Origin of the ingredients |
+| First bound | Template | Base | Origin of the ingredients |
 | --- | --- | --- | --- |
 | R(3,5,5) | – | circulant atom (3,5,5 ; 146) | found by SAT search on the Gaussian-integer ring Z[i]/(11+5i) (see below) |
 | R(3,5,6) | (5,6,3 ; 136) | K<sub>2</sub> | template found by our SAT searches |
@@ -79,7 +83,12 @@ A **linear** colouring on the vertices 0,…,N−1 gives the edge {i,j} the colo
 All verifiers use only the standard library of Python or C++ and are independent of the programs that produced the colourings. Compile with `g++ -O2 -o verify tools/verify.cpp` and `g++ -O2 -o verify_linear0 tools/verify_linear0.cpp`.
 
 ```bash
-# exhaustive, EVERY vertex examined (no symmetry argument)
+# exhaustive, EVERY vertex examined (no symmetry argument); current bounds
+./verify firstrow records/R_3_4_5_5_n929_firstrow.txt 3,4,5,5      # SUCCESS ... R(3,4,5,5) >= 930   (about 10 s)
+./verify firstrow records/R_3_4_5_6_n1315_firstrow.txt 3,4,5,6     # SUCCESS ... R(3,4,5,6) >= 1316  (about 12 s)
+./verify firstrow records/R_3_5_5_5_n1625_firstrow.txt 3,5,5,5     # SUCCESS ... R(3,5,5,5) >= 1626  (about 20 s)
+
+# the same verifier on the first certificates of Section 1
 ./verify firstrow records/R_3_5_5_n146_firstrow.txt 3,5,5          # SUCCESS ... R(3,5,5) >= 147
 ./verify firstrow records/R_3_5_6_n191_firstrow.txt 3,5,6          # SUCCESS ... R(3,5,6) >= 192
 ./verify firstrow records/R_3_5_7_n266_firstrow.txt 3,5,7          # SUCCESS ... R(3,5,7) >= 267
@@ -89,7 +98,7 @@ All verifiers use only the standard library of Python or C++ and are independent
 ./verify matrix   records/R_3_4_5_6_n1064_matrix.txt 3,4,5,6       # SUCCESS ... R(3,4,5,6) >= 1065  (about 10 s)
 
 # linear colourings: cliques through vertex 0 only (see the translation argument below); much faster, needed for large N
-./verify_linear0 records/R_5_5_5_5_5_n44337_firstrow.txt 5,5,5,5,5   # R(5,5,5,5,5) >= 44338
+./verify_linear0 records/R_5_5_5_5_5_n44337_firstrow.txt 5,5,5,5,5   # R(5,5,5,5,5) >= 44338 (first bound)
 
 python3 tools/verify.py firstrow records/R_3_4_5_5_n769_firstrow.txt 3,4,5,5   # the same check in Python (vertex 0 only), a few seconds
 python3 tools/build_all.py                                                       # rebuilds six certificates from their ingredients
@@ -98,10 +107,10 @@ python3 tools/check_template.py ingredients/template_5_5_3_m99.txt 5,5          
 
 *Translation argument.* In a linear colouring the colour of {i,j} depends only on |i−j|, so a monochromatic clique with smallest vertex x can be translated by −x into {0,…,N−1}. Hence a monochromatic clique exists if and only if one exists through vertex 0, and it suffices to search the neighbourhood of vertex 0.
 
-**Status of the two largest colourings.**
+**Status of the two largest colourings of Section 1 (first bounds).**
 
-* **R(5,5,5,5,5) ≥ 44,338 (N = 44,337).** Verified exhaustively with `verify_linear0` (cliques through vertex 0, by the translation argument): no K<sub>5</sub> in any of the five colours (degrees of vertex 0: 14,484 in colour 0 and 4,636 in colour 4; total running time 1,361 s on one core of our machine).
-* **R<sub>7</sub>(5) ≥ 4,344,970 (N = 4,344,969).** The colouring is the composition of the template (5,5,3 ; 99) with the 44,337-vertex colouring above. It has 4.3 million vertices and **cannot be verified by exhaustive search**: it rests on Rowley's composition theorem. We checked with [`tools/check_template.py`](tools/check_template.py) that the template (5,5,3 ; 99) satisfies the two defining conditions of a Rowley template as we implement them (the joker colour has no triangle, and no colour contains a forbidden clique in the periodic colouring, examined on a window of (k−1)(m−2)+1 vertices); we did not re-prove the composition theorem itself, and we have not compared our statement of the conditions line by line with Rowley's paper. The evidence we have is that (i) its composition with K<sub>2</sub> (R(3,5,5), 139 vertices), (ii) its composition with the atom (5,5,5 ; 453) (R(5,5,5,5,5), 44,337 vertices) and (iii) the same double composition as for R<sub>7</sub>(5) but starting from K<sub>2</sub> (limits (5,5,5,5,3), 13,565 vertices) were all verified exhaustively. Treat this record as conditional on the composition theorem until an independent check of the template is available.
+* **First bound R(5,5,5,5,5) ≥ 44,338 (N = 44,337).** Verified exhaustively with `verify_linear0` (cliques through vertex 0, by the translation argument): no K<sub>5</sub> in any of the five colours (degrees of vertex 0: 14,484 in colour 0 and 4,636 in colour 4; total running time 1,361 s on one core of our machine).
+* **First bound R<sub>7</sub>(5) ≥ 4,344,970 (N = 4,344,969).** The colouring is the composition of the template (5,5,3 ; 99) with the 44,337-vertex colouring above. It has 4.3 million vertices and **cannot be verified by exhaustive search**: it rests on Rowley's composition theorem. We checked with [`tools/check_template.py`](tools/check_template.py) that the template (5,5,3 ; 99) satisfies the two defining conditions of a Rowley template as we implement them (the joker colour has no triangle, and no colour contains a forbidden clique in the periodic colouring, examined on a window of (k−1)(m−2)+1 vertices); we did not re-prove the composition theorem itself, and we have not compared our statement of the conditions line by line with Rowley's paper. The evidence we have is that (i) its composition with K<sub>2</sub> (R(3,5,5), 139 vertices), (ii) its composition with the atom (5,5,5 ; 453) (R(5,5,5,5,5), 44,337 vertices) and (iii) the same double composition as for R<sub>7</sub>(5) but starting from K<sub>2</sub> (limits (5,5,5,5,3), 13,565 vertices) were all verified exhaustively. Treat this record as conditional on the composition theorem until an independent check of the template is available.
 
 ## 5. The Atlas
 
