@@ -1,7 +1,7 @@
 {
   "author": "Julien Courties",
-  "date": "2026-11-30",
-  "note": "previous values are the best known to the author from the tables used; the literature search was not exhaustive; not peer reviewed v23: values raised by the septupling and quadrupling work; certificates pending for R(5,5,5,5,5) >= 46,298 and R7(5) >= 4,537,050 (see CHANGELOG).",
+  "date": "2026-12-23",
+  "note": "previous values are the best known to the author from the tables used; the literature search was not exhaustive; not peer reviewed v23: values raised by the septupling and quadrupling work; certificates pending for R(5,5,5,5,5) >= 46,298 and R7(5) >= 4,537,050 (see CHANGELOG). v26: the nine values are unchanged; see CHANGELOG for the other rows that now exceed a published value (R(3,10,10), R(4,4,4,4), R(4,4,4,4,4,4,4)).",
   "records": [
     {
       "number": "R(3,5,5)",
@@ -138,5 +138,5 @@
       "verification": "composition theorem, see README section 4"
     }
   ],
-  "version": "v25"
+  "version": "v26"
 }
